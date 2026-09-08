@@ -81,3 +81,9 @@
 [![Email](https://img.shields.io/badge/Email-a13989358483%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:a13989358483@gmail.com)
 
 > 对 AI Agent / LLM 工程化相关的交流合作感兴趣，欢迎邮件联系。
+
+## Creators
+
+- Heliotrope
+- Claude Code
+- Codex
