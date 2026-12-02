@@ -51,9 +51,9 @@
 
 | 项目 | 描述 | 技术栈 |
 |------|------|--------|
-| **[Invest Agent](https://github.com/Heliotrope-dev/finance-agent)** | 多市场行情+财务+新闻交叉验证的投研工具，AI 只做交叉核实和总结，不做黑箱荐股，线上跑着自己在用 | Python · Streamlit · Futu OpenAPI |
-| **[Math Solver Agent](https://github.com/Heliotrope-dev/math-agent)** | 基于 LLM Tool Use 的数学解题 Agent，含 Agentic Loop、符号计算引擎与步骤分解工具 | Python · Tool Use · SymPy |
-| **[OpenClaw 搭建实战](https://github.com/Heliotrope-dev/openclaw-setup-guide)** | 私人 AI 助手落地记录：微信接入、远程控制、7x24 小时稳定运行的踩坑总结 | OpenClaw · 部署运维 |
+| **[Invest Agent](https://github.com/Heliotrope-dev/finance-agent)** · [打开网站](https://invest.heliotrope.online/) | 多市场行情+财务+新闻交叉验证的投研工具，AI 只做交叉核实和总结，不做黑箱荐股，线上跑着自己在用 | Python · Streamlit · Futu OpenAPI |
+| **[Math Solver Agent](https://github.com/Heliotrope-dev/math-agent)** · [打开网站](https://math.heliotrope.online/about/) | 基于 LLM Tool Use 的数学解题 Agent，含 Agentic Loop、符号计算引擎与步骤分解工具 | Python · Tool Use · SymPy |
+| **[OpenClaw 搭建实战](https://github.com/Heliotrope-dev/openclaw-setup-guide)** · [打开网站](https://guide.heliotrope.online/) | 私人 AI 助手落地记录：微信接入、远程控制、7x24 小时稳定运行的踩坑总结 | OpenClaw · 部署运维 |
 
 ---
 
@@ -67,12 +67,9 @@
 
 ---
 
-## GitHub Stats
+## GitHub 活动
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Heliotrope-dev&show_icons=true&theme=default&hide_border=true&count_private=true&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heliotrope-dev&layout=compact&hide_border=true&theme=default" />
-</p>
+[公开贡献记录](https://github.com/Heliotrope-dev#js-contribution-activity-heading) · [全部公开仓库](https://github.com/Heliotrope-dev?tab=repositories)
 
 ---
 
